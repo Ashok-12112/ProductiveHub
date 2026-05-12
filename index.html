@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productivity Dashboard</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <div id="main">
+
+
+    <header class="dashboard-header">
+
+      <div class="time-box glass">
+        <h1 id="current-time">00:00:00</h1>
+        <h3 id="current-date">Loading...</h3>
+      </div>
+
+
+      <div class="weather-box glass">
+        <i class="ri-cloudy-line"></i>
+
+        <div>
+          <h2>27°C</h2>
+          <p>Bangalore, India</p>
+        </div>
+      </div>
+
+    </header>
+
+
+    <!-- MAIN CARDS -->
+
+    <section class="dashboard-cards">
+
+      <div class="card glass" data-page="todo-page">
+        <i class="ri-task-line"></i>
+        <h2>To Do List</h2>
+        <p>Add, complete and delete your daily tasks</p>
+      </div>
+
+
+      <div class="card glass" data-page="planner-page">
+        <i class="ri-calendar-check-line"></i>
+        <h2>Daily Planner</h2>
+        <p>Organise your complete day schedule</p>
+      </div>
+
+
+      <div class="card glass" data-page="timer-page">
+        <i class="ri-timer-flash-line"></i>
+        <h2>Pomodoro Timer</h2>
+        <p>Focus on work using smart timer sessions</p>
+      </div>
+
+
+      <div class="card glass" data-page="goals-page">
+        <i class="ri-flag-line"></i>
+        <h2>Daily Goals</h2>
+        <p>Create goals and track your progress</p>
+      </div>
+
+    </section>
+
+
+    <!-- TODO PAGE -->
+
+    <section class="feature-page" id="todo-page">
+
+      <button class="close-btn">Close</button>
+
+      <h1>To Do List</h1>
+
+
+      <div class="todo-container">
+
+        <div class="add-task glass">
+
+          <form id="todo-form">
+
+            <input
+              type="text"
+              id="task-input"
+              placeholder="Enter Task"
+              required
+            />
+
+
+            <textarea
+              id="task-details"
+              placeholder="Task Details"
+            ></textarea>
+
+
+            <button>Add Task</button>
+
+          </form>
+
+        </div>
+
+
+        <div class="task-list glass" id="task-list">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PLANNER PAGE -->
+
+    <section class="feature-page" id="planner-page">
+
+      <button class="close-btn">Close</button>
+
+      <h1>Daily Planner</h1>
+
+
+      <div class="planner-box">
+
+        <div class="planner-item glass">
+          <span>6 AM</span>
+          <input type="text" placeholder="Morning routine" />
+        </div>
+
+
+        <div class="planner-item glass">
+          <span>9 AM</span>
+          <input type="text" placeholder="Study / Work" />
+        </div>
+
+
+        <div class="planner-item glass">
+          <span>1 PM</span>
+          <input type="text" placeholder="Lunch / Break" />
+        </div>
+
+
+        <div class="planner-item glass">
+          <span>4 PM</span>
+          <input type="text" placeholder="Meetings / Practice" />
+        </div>
+
+
+        <div class="planner-item glass">
+          <span>8 PM</span>
+          <input type="text" placeholder="Workout / Reading" />
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- TIMER PAGE -->
+
+    <section class="feature-page" id="timer-page">
+
+      <button class="close-btn">Close</button>
+
+      <h1>Pomodoro Timer</h1>
+
+
+      <div class="timer-container glass">
+
+        <h2 id="timer">25:00</h2>
+
+
+        <div class="timer-buttons">
+          <button id="start-btn">Start</button>
+          <button id="pause-btn">Pause</button>
+          <button id="reset-btn">Reset</button>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- GOALS PAGE -->
+
+    <section class="feature-page" id="goals-page">
+
+      <button class="close-btn">Close</button>
+
+      <h1>Daily Goals</h1>
+
+
+      <div class="goals-top glass">
+
+        <input
+          type="text"
+          id="goal-input"
+          placeholder="Enter Your Goal"
+        />
+
+        <button id="add-goal-btn">Add Goal</button>
+
+      </div>
+
+
+      <div class="goals-container" id="goals-container">
+
+      </div>
+
+    </section>
+
+
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
